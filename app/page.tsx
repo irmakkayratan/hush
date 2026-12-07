@@ -542,7 +542,7 @@ export default function Home() {
               Your work, in your own words.
             </h1>
             <p className="mt-6 max-w-md text-base leading-relaxed text-gray-600">
-              Tell HUSH what you&apos;ve been working on by recording a quick voice note or writing a few lines in any of the supported languages. HUSH finds the relevant Notion task and prepares an English update for your team.
+              Tell HUSH what you&apos;ve been working on with a quick voice note or a few written lines, in any of 7 languages. HUSH finds the matching Notion task and turns your note into a clear English update for your team.
             </p>
             <p className="mt-3 text-sm text-gray-500">You can check the wording, choose a status and decide when it&apos;s ready to share.</p>
             <button type="button" disabled={isSigningIn} onClick={() => void openWorkspace()}
@@ -562,10 +562,11 @@ export default function Home() {
               <h2 className="mt-2 text-lg font-semibold">Launch announcement</h2>
               <p className="mt-5 text-xs text-gray-500">Team update</p>
               <p className="mt-2 text-sm leading-relaxed">The launch announcement is underway, with references collected and a first draft planned for the team tomorrow.</p>
-              <div className="mt-5 flex flex-wrap items-center gap-2 text-xs">
-                <span className="rounded-full border border-[#D9DDD8] px-3 py-2">Idea</span>
-                <span aria-label="changes to">→</span>
-                <span className="rounded-full bg-[#EDF2EE] px-3 py-2">Drafting</span>
+              <p className="mt-5 text-xs text-gray-500">Status</p>
+              <div className="mt-2 inline-flex items-center gap-3 border-b border-black pb-1 text-sm">
+                <span className="text-gray-500">Idea</span>
+                <span aria-label="changes to" className="text-gray-400">→</span>
+                <span className="font-semibold">Drafting</span>
               </div>
               <p className="mt-5 text-xs text-gray-500">The task and status are suggestions until you confirm them.</p>
             </div>
